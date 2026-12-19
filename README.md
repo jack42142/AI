@@ -1,4 +1,4 @@
-# Awesome Open Source Models (2026)
+# Awesome Open Source Models
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Awesome](https://img.shields.io/badge/awesome-open--source--ai-ff69b4.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
 
